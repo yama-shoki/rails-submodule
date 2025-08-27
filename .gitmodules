@@ -1,0 +1,9 @@
+[submodule "hello_app"]
+	path = hello_app
+	url = git@github.com:yama-shoki/rails-hello.git
+[submodule "toy_app"]
+	path = toy_app
+	url = git@github.com:yama-shoki/rails-toy.git
+[submodule "sample_app"]
+	path = sample_app
+	url = git@github.com:yama-shoki/rails-sample-app.git
